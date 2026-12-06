@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 8" role="img" aria-label="">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".25" stop-color="#22D3EE"/><stop offset=".75" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
+<filter id="gl" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.sp{animation:run 9s ease-in-out infinite}
+@keyframes run{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(1200px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.sp{animation:none;opacity:0}}
+</style>
+<rect x="0" y="3" width="1200" height="2" rx="1" fill="url(#g)" opacity=".7"/>
+<circle class="sp" cx="0" cy="4" r="3" fill="#E6EDF3" filter="url(#gl)" opacity="0"/>
+</svg>

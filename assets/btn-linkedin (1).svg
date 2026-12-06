@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150" height="40" viewBox="0 0 150 40" role="img" aria-label="LeetCode">
+<title>LeetCode</title>
+<defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+<rect x="1" y="1" width="148" height="38" rx="19" fill="#0D1424" stroke="url(#s)" stroke-opacity=".85" stroke-width="1.2"/>
+<svg x="16" y="10" width="20" height="20" viewBox="0 0 128 128"><path d="M44 40 L16 64 L44 88 M84 40 L112 64 L84 88 M72 32 L56 96" fill="none" stroke="#22D3EE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<text x="46" y="25" font-family="'Segoe UI', Inter, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF3">LeetCode</text>
+</svg>

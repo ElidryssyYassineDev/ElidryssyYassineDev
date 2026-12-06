@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Yassine Idryssy, Software Engineer</title>
+<desc id="d">Banner with the name Yassine Idryssy and the headline Software Engineer, backend and full-stack. Four concentric rings labeled Domain, Application, Infrastructure and API illustrate Clean Architecture.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B16"/><stop offset="1" stop-color="#0B1430"/></linearGradient>
+<radialGradient id="gc" cx="960" cy="150" r="360" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22D3EE" stop-opacity=".20"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv" cx="120" cy="320" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".24"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+<radialGradient id="core" cx="960" cy="150" r="34" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset="1" stop-color="#3B82F6" stop-opacity=".08"/></radialGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#3B82F6" stroke-opacity=".09"/></pattern>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="round"><rect width="1200" height="300" rx="18"/></clipPath>
+</defs>
+<style>
+.r{transform-box:view-box;transform-origin:960px 150px}
+.ra{animation:cw 120s linear infinite}
+.rb{animation:ccw 90s linear infinite}
+.rc{animation:cw 60s linear infinite}
+.core{animation:pulse 4s ease-in-out infinite}
+@keyframes cw{to{transform:rotate(360deg)}}
+@keyframes ccw{to{transform:rotate(-360deg)}}
+@keyframes pulse{0%,100%{opacity:.6}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.r,.core{animation:none}}
+</style>
+<g clip-path="url(#round)">
+<rect width="1200" height="300" fill="url(#bg)"/>
+<rect width="1200" height="300" fill="url(#grid)"/>
+<rect width="1200" height="300" fill="url(#gc)"/>
+<rect width="1200" height="300" fill="url(#gv)"/>
+<text x="62" y="146" font-family="'Segoe UI', Inter, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="-2" fill="#E6EDF3">Yassine Idryssy</text>
+<text x="66" y="198" font-family="'Segoe UI', Inter, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="34" fill="#9FB0CC">Software Engineer, backend and full-stack</text>
+<rect x="66" y="226" width="104" height="4" rx="2" fill="url(#bar)"/>
+<g class="r ra" fill="none">
+<circle cx="960" cy="150" r="138" stroke="#22D3EE" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+<circle cx="960" cy="12" r="4" fill="#22D3EE" filter="url(#glow)"/>
+</g>
+<g class="r rb" fill="none">
+<circle cx="960" cy="150" r="105" stroke="#3B82F6" stroke-opacity=".65" stroke-width="1.5" stroke-dasharray="30 14"/>
+<circle cx="960" cy="45" r="4" fill="#3B82F6" filter="url(#glow)"/>
+</g>
+<g class="r rc" fill="none">
+<circle cx="960" cy="150" r="70" stroke="#8B5CF6" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="6 8"/>
+<circle cx="960" cy="80" r="4" fill="#8B5CF6" filter="url(#glow)"/>
+</g>
+<circle class="core" cx="960" cy="150" r="34" fill="url(#core)" stroke="#22D3EE" stroke-width="1.5"/>
+<g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="12.5" fill="#9FB0CC" text-anchor="middle">
+<text x="960" y="30">API</text>
+<text x="960" y="63">Infrastructure</text>
+<text x="960" y="98">Application</text>
+<text x="960" y="154" fill="#E6EDF3">Domain</text>
+</g>
+</g>
+<rect x=".5" y=".5" width="1199" height="299" rx="17.5" fill="none" stroke="#1B2740"/>
+</svg>
